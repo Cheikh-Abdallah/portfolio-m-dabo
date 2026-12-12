@@ -145,6 +145,10 @@ body {
 .section-header h2 { font-size: 2.5rem; margin-bottom: 10px; }
 .section-header p { color: var(--text-muted); font-size: 1.1rem; }
 
+.formation-group { max-width: 1200px; margin: 0 auto 56px; }
+.formation-group:last-child { margin-bottom: 0; }
+.formation-group-title { font-size: 1.7rem; margin-bottom: 24px; }
+
 .grid-formations {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -186,18 +190,19 @@ body {
 }
 .card:hover .card-glow { opacity: 1; }
 
-.card-logo {
+.module-icon {
+    width: 60px;
     height: 60px;
-    width: auto;
-    max-width: 80%;
-    object-fit: contain;
     align-self: flex-start;
     margin-bottom: 20px;
-    position: relative; z-index: 1;
-    /* Astuce pour les logos sombres sur fond sombre */
-    background: rgba(255,255,255,0.9);
-    padding: 5px 10px;
-    border-radius: 8px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    z-index: 1;
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(147, 197, 253, 0.2);
+    border-radius: 16px;
+    font-size: 2rem;
 }
 .card h3 { font-size: 1.4rem; margin-bottom: 10px; position: relative; z-index: 1; }
 .card p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; flex-grow: 1; position: relative; z-index: 1; }
